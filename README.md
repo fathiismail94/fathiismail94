@@ -26,14 +26,8 @@ I specialize in developing clean UI/UX design interfaces, interactive web applic
 
 🏆 **CareerX: Innovation Carnival FSKTM** > Secured **3rd Place** showcasing innovative web solutions and technical presentation design.
 
----
 
-### 📊 GitHub Stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=fathiismail&show_icons=true&theme=tokyonight" alt="Fathi's GitHub Stats" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fathiismail&theme=tokyonight" alt="GitHub Streak" height="180" />
-</p>
 
 ---
 
